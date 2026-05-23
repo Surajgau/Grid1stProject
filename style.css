@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Times New Roman', Times, serif;
+}
+main{
+    /* height: 100%; */
+    max-height: 100vh;;
+    width: 100%;
+    background-color: rgb(14, 5, 5);
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    padding:30px;
+    /* grid-template-rows: 50% 25% 25%; */
+    grid-template-areas:
+     "left-top top-center1 top-center2 right-top"
+     "left-top center center right-top"
+     "left-center center center right-bottom"
+     "left-bottom left-bottom bottom-center right-bottom";
+
+}
+div{
+    border-radius: 20px;
+      overflow: hidden;
+}
+.left-top{
+background-color: red;
+grid-area: left-top;
+}
+.left-center{
+background-color: rgb(255, 241, 180);
+grid-area: left-center;
+}
+.left-bottom{
+background-color: rgb(56, 180, 32);
+grid-area:left-bottom ;
+
+}
+.top-center1{
+background-color: rgb(206, 252, 255);
+grid-area:top-center1 ;
+}
+.top-center2{
+background-color: rgb(3, 103, 235);
+grid-area: top-center2;
+
+}
+.center{
+background-color: rgb(216, 160, 248);
+grid-area:center ;
+}
+
+.bottom-center{
+background-color: rgb(252, 41, 234);
+grid-area:bottom-center ;
+}
+.right-top{
+background-color: rgb(131, 47, 124);
+grid-area:right-top ;
+}
+.right-bottom{
+background-color: rgb(76, 0, 255);
+grid-area:right-bottom ;
+}
+
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius:20px;
+}
